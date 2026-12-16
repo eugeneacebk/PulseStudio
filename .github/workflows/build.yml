@@ -15,6 +15,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Unzip PulseStudio project
+        run: unzip -o PulseStudio-Android.zip
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
